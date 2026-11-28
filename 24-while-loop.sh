@@ -10,8 +10,7 @@ count=1
 #    ((count++))
 #done
 
-while IFS= read 0r line; do
+while IFS= read or line; do
     # Process each line here
     echo "$line"
 done < ./21-script-1.sh # input which file to read
-0
