@@ -18,5 +18,7 @@ echo "$FILES_TO_DELETE"
 
 while IFS= read -r filepath; do
     # Process each line here
-    echo "$filepath"
+    echo "Deleting file : $filepath"
+    rm -f $filepath
+    echo "De
 done <<< $FILES_TO_DELETE
