@@ -20,5 +20,5 @@ while IFS= read -r filepath; do
     # Process each line here
     echo "Deleting file : $filepath"
     rm -f $filepath
-    echo "De
+    echo "Delete file: $filepath"
 done <<< $FILES_TO_DELETE
